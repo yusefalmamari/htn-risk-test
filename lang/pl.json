@@ -1,0 +1,105 @@
+{
+    "meta": {
+        "title": "Test oceny ryzyka nadciśnienia",
+        "description": "Wykonaj krótką ocenę opartą na skali ryzyka Framingham, aby poznać swoje czynniki ryzyka nadciśnienia i zadbać o zdrowie serca."
+    },
+    "language": {
+        "label": "Język",
+        "loadError": "Nie udało się wczytać pliku językowego."
+    },
+    "buttons": {
+        "continue": "Dalej",
+        "back": "Wstecz",
+        "retry": "Rozpocznij od nowa"
+    },
+    "bmi": {
+        "units": "Jednostki",
+        "metric": {
+            "label": "Metryczne",
+            "height": "Wzrost (cm)",
+            "weight": "Waga (kg)"
+        },
+        "imperial": {
+            "label": "Imperialne",
+            "feet": "Wzrost (ft)",
+            "inches": "Wzrost (in)",
+            "weight": "Waga (lb)"
+        },
+        "error": "Wprowadź prawidłowe wartości"
+    },
+    "result": {
+        "title": "Wynik oceny",
+        "message": "Uwaga: to ocena ryzyka oparta na skali ryzyka nadciśnienia Framingham. Wysoki wynik oznacza potrzebę uważnej kontroli ciśnienia i zmian w stylu życia."
+    },
+    "levels": ["Niskie ryzyko", "Umiarkowane ryzyko", "Wysokie ryzyko"],
+    "table": {
+        "caption": "Poziomy ryzyka według punktacji",
+        "risk": "Poziom ryzyka",
+        "score": "Punkty"
+    },
+    "questions": [
+        {
+            "q": "Jaka jest Twoja płeć?",
+            "key": "sex",
+            "a": [
+                { "t": "Mężczyzna", "s": 0, "id": "male" },
+                { "t": "Kobieta", "s": 1, "id": "female" }
+            ]
+        },
+        {
+            "q": "Ile masz lat?",
+            "key": "age",
+            "a": [
+                { "t": "Poniżej 35", "s": 0 },
+                { "t": "35 - 44", "s": 2 },
+                { "t": "45 - 54", "s": 4 },
+                { "t": "55 - 64", "s": 6 },
+                { "t": "65 lub więcej", "s": 8 }
+            ]
+        },
+        {
+            "q": "Jakie masz zwykle ciśnienie skurczowe (górna liczba)?",
+            "key": "pressure",
+            "a": [
+                { "t": "Poniżej 115", "s": 0 },
+                { "t": "115 - 119", "s": 2 },
+                { "t": "120 - 124", "s": 4 },
+                { "t": "125 - 129", "s": 6 },
+                { "t": "130 - 134", "s": 8 },
+                { "t": "135 - 139", "s": 10 }
+            ]
+        },
+        {
+            "q": "Jakie masz zwykle ciśnienie rozkurczowe (dolna liczba)?",
+            "key": "pressure",
+            "a": [
+                { "t": "Poniżej 70", "s": 0 },
+                { "t": "70 - 74", "s": 1 },
+                { "t": "75 - 79", "s": 2 },
+                { "t": "80 - 84", "s": 3 },
+                { "t": "85 - 89", "s": 4 }
+            ]
+        },
+        {
+            "q": "Czy któreś z Twoich rodziców chorowało na nadciśnienie?",
+            "key": "family",
+            "a": [
+                { "t": "Tak", "s": 2 },
+                { "t": "Nie", "s": 0 }
+            ]
+        },
+        {
+            "q": "Czy obecnie palisz?",
+            "key": "smoke",
+            "a": [
+                { "t": "Tak", "s": 1 },
+                { "t": "Nie", "s": 0 }
+            ]
+        },
+        {
+            "q": "Podaj wzrost i wagę, aby ocenić ryzyko na podstawie BMI",
+            "key": "weight",
+            "isBMI": true
+        }
+    ]
+}

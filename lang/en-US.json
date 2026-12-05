@@ -1,0 +1,173 @@
+{
+    "meta": {
+        "title": "Hypertension Risk Assessment Quiz",
+        "description": "Take this quick assessment based on the Framingham score to learn your risk factors for high blood pressure and protect your heart health."
+    },
+    "language": {
+        "label": "Language",
+        "loadError": "Could not load language file."
+    },
+    "buttons": {
+        "continue": "Continue",
+        "back": "Back",
+        "retry": "Restart Quiz"
+    },
+    "bmi": {
+        "units": "Units",
+        "metric": {
+            "label": "Metric",
+            "height": "Height (cm)",
+            "weight": "Weight (kg)"
+        },
+        "imperial": {
+            "label": "Imperial",
+            "feet": "Height (ft)",
+            "inches": "Height (in)",
+            "weight": "Weight (lb)"
+        },
+        "error": "Please enter valid values"
+    },
+    "result": {
+        "title": "Assessment Result",
+        "message": "Note: This assessment is based on the Framingham Hypertension Risk Score. High scores indicate a need to closely monitor your blood pressure and make lifestyle changes."
+    },
+    "levels": ["Low Risk", "Moderate Risk", "High Risk"],
+    "table": {
+        "caption": "Risk levels by score",
+        "risk": "Risk level",
+        "score": "Score"
+    },
+    "questions": [
+        {
+            "q": "What is your sex?",
+            "key": "sex",
+            "a": [
+                {
+                    "t": "Male",
+                    "s": 0,
+                    "id": "male"
+                },
+                {
+                    "t": "Female",
+                    "s": 1,
+                    "id": "female"
+                }
+            ]
+        },
+        {
+            "q": "How old are you?",
+            "key": "age",
+            "a": [
+                {
+                    "t": "Under 35",
+                    "s": 0
+                },
+                {
+                    "t": "35 - 44",
+                    "s": 2
+                },
+                {
+                    "t": "45 - 54",
+                    "s": 4
+                },
+                {
+                    "t": "55 - 64",
+                    "s": 6
+                },
+                {
+                    "t": "65 or older",
+                    "s": 8
+                }
+            ]
+        },
+        {
+            "q": "What is your usual systolic blood pressure (the top number)?",
+            "key": "pressure",
+            "a": [
+                {
+                    "t": "Under 115",
+                    "s": 0
+                },
+                {
+                    "t": "115 - 119",
+                    "s": 2
+                },
+                {
+                    "t": "120 - 124",
+                    "s": 4
+                },
+                {
+                    "t": "125 - 129",
+                    "s": 6
+                },
+                {
+                    "t": "130 - 134",
+                    "s": 8
+                },
+                {
+                    "t": "135 - 139",
+                    "s": 10
+                }
+            ]
+        },
+        {
+            "q": "What is your usual diastolic blood pressure (the bottom number)?",
+            "key": "pressure",
+            "a": [
+                {
+                    "t": "Under 70",
+                    "s": 0
+                },
+                {
+                    "t": "70 - 74",
+                    "s": 1
+                },
+                {
+                    "t": "75 - 79",
+                    "s": 2
+                },
+                {
+                    "t": "80 - 84",
+                    "s": 3
+                },
+                {
+                    "t": "85 - 89",
+                    "s": 4
+                }
+            ]
+        },
+        {
+            "q": "Has either of your parents had high blood pressure?",
+            "key": "family",
+            "a": [
+                {
+                    "t": "Yes",
+                    "s": 2
+                },
+                {
+                    "t": "No",
+                    "s": 0
+                }
+            ]
+        },
+        {
+            "q": "Do you currently smoke?",
+            "key": "smoke",
+            "a": [
+                {
+                    "t": "Yes",
+                    "s": 1
+                },
+                {
+                    "t": "No",
+                    "s": 0
+                }
+            ]
+        },
+        {
+            "q": "Enter your height and weight to calculate BMI risk",
+            "key": "weight",
+            "isBMI": true
+        }
+    ]
+}

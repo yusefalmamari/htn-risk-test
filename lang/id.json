@@ -1,0 +1,105 @@
+{
+    "meta": {
+        "title": "Kuis Penilaian Risiko Hipertensi",
+        "description": "Ikuti penilaian singkat berbasis Skor Risiko Framingham ini untuk mengetahui faktor risiko tekanan darah tinggi Anda dan menjaga kesehatan jantung."
+    },
+    "language": {
+        "label": "Bahasa",
+        "loadError": "Berkas bahasa tidak dapat dimuat."
+    },
+    "buttons": {
+        "continue": "Lanjutkan",
+        "back": "Kembali",
+        "retry": "Ulangi Kuis"
+    },
+    "bmi": {
+        "units": "Satuan",
+        "metric": {
+            "label": "Metrik",
+            "height": "Tinggi badan (cm)",
+            "weight": "Berat badan (kg)"
+        },
+        "imperial": {
+            "label": "Imperial",
+            "feet": "Tinggi badan (ft)",
+            "inches": "Tinggi badan (in)",
+            "weight": "Berat badan (lb)"
+        },
+        "error": "Masukkan nilai yang valid"
+    },
+    "result": {
+        "title": "Hasil Penilaian",
+        "message": "Catatan: Ini adalah penilaian risiko berdasarkan Skor Risiko Hipertensi Framingham. Skor tinggi menunjukkan perlunya pemantauan tekanan darah secara ketat dan penyesuaian gaya hidup."
+    },
+    "levels": ["Risiko Rendah", "Risiko Sedang", "Risiko Tinggi"],
+    "table": {
+        "caption": "Tingkat risiko berdasarkan skor",
+        "risk": "Tingkat risiko",
+        "score": "Skor"
+    },
+    "questions": [
+        {
+            "q": "Apa jenis kelamin Anda?",
+            "key": "sex",
+            "a": [
+                { "t": "Laki-laki", "s": 0, "id": "male" },
+                { "t": "Perempuan", "s": 1, "id": "female" }
+            ]
+        },
+        {
+            "q": "Berapa usia Anda?",
+            "key": "age",
+            "a": [
+                { "t": "Di bawah 35", "s": 0 },
+                { "t": "35 - 44", "s": 2 },
+                { "t": "45 - 54", "s": 4 },
+                { "t": "55 - 64", "s": 6 },
+                { "t": "65 atau lebih", "s": 8 }
+            ]
+        },
+        {
+            "q": "Berapa tekanan darah sistolik Anda biasanya (angka atas)?",
+            "key": "pressure",
+            "a": [
+                { "t": "Di bawah 115", "s": 0 },
+                { "t": "115 - 119", "s": 2 },
+                { "t": "120 - 124", "s": 4 },
+                { "t": "125 - 129", "s": 6 },
+                { "t": "130 - 134", "s": 8 },
+                { "t": "135 - 139", "s": 10 }
+            ]
+        },
+        {
+            "q": "Berapa tekanan darah diastolik Anda biasanya (angka bawah)?",
+            "key": "pressure",
+            "a": [
+                { "t": "Di bawah 70", "s": 0 },
+                { "t": "70 - 74", "s": 1 },
+                { "t": "75 - 79", "s": 2 },
+                { "t": "80 - 84", "s": 3 },
+                { "t": "85 - 89", "s": 4 }
+            ]
+        },
+        {
+            "q": "Apakah orang tua Anda memiliki riwayat hipertensi?",
+            "key": "family",
+            "a": [
+                { "t": "Ya", "s": 2 },
+                { "t": "Tidak", "s": 0 }
+            ]
+        },
+        {
+            "q": "Apakah saat ini Anda merokok?",
+            "key": "smoke",
+            "a": [
+                { "t": "Ya", "s": 1 },
+                { "t": "Tidak", "s": 0 }
+            ]
+        },
+        {
+            "q": "Masukkan tinggi dan berat badan untuk menilai risiko IMT",
+            "key": "weight",
+            "isBMI": true
+        }
+    ]
+}

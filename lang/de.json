@@ -1,0 +1,105 @@
+{
+    "meta": {
+        "title": "Bluthochdruck-Risikotest",
+        "description": "Mit diesem kurzen Test nach dem Framingham-Risikoscore prüfen Sie Ihre Risikofaktoren für Bluthochdruck und tun etwas für Ihre Herzgesundheit."
+    },
+    "language": {
+        "label": "Sprache",
+        "loadError": "Die Sprachdatei konnte nicht geladen werden."
+    },
+    "buttons": {
+        "continue": "Weiter",
+        "back": "Zurück",
+        "retry": "Test neu starten"
+    },
+    "bmi": {
+        "units": "Einheiten",
+        "metric": {
+            "label": "Metrisch",
+            "height": "Größe (cm)",
+            "weight": "Gewicht (kg)"
+        },
+        "imperial": {
+            "label": "Imperial",
+            "feet": "Größe (ft)",
+            "inches": "Größe (in)",
+            "weight": "Gewicht (lb)"
+        },
+        "error": "Bitte geben Sie gültige Werte ein"
+    },
+    "result": {
+        "title": "Testergebnis",
+        "message": "Hinweis: Dies ist eine Risikoeinschätzung nach dem Framingham-Hypertonie-Risikoscore. Hohe Werte zeigen, dass der Blutdruck engmaschig kontrolliert und der Lebensstil angepasst werden sollte."
+    },
+    "levels": ["Niedriges Risiko", "Mittleres Risiko", "Hohes Risiko"],
+    "table": {
+        "caption": "Risikostufen nach Punktzahl",
+        "risk": "Risikostufe",
+        "score": "Punkte"
+    },
+    "questions": [
+        {
+            "q": "Was ist Ihr Geschlecht?",
+            "key": "sex",
+            "a": [
+                { "t": "Männlich", "s": 0, "id": "male" },
+                { "t": "Weiblich", "s": 1, "id": "female" }
+            ]
+        },
+        {
+            "q": "Wie alt sind Sie?",
+            "key": "age",
+            "a": [
+                { "t": "Unter 35", "s": 0 },
+                { "t": "35 - 44", "s": 2 },
+                { "t": "45 - 54", "s": 4 },
+                { "t": "55 - 64", "s": 6 },
+                { "t": "65 oder älter", "s": 8 }
+            ]
+        },
+        {
+            "q": "Wie hoch ist Ihr systolischer Blutdruck normalerweise (oberer Wert)?",
+            "key": "pressure",
+            "a": [
+                { "t": "Unter 115", "s": 0 },
+                { "t": "115 - 119", "s": 2 },
+                { "t": "120 - 124", "s": 4 },
+                { "t": "125 - 129", "s": 6 },
+                { "t": "130 - 134", "s": 8 },
+                { "t": "135 - 139", "s": 10 }
+            ]
+        },
+        {
+            "q": "Wie hoch ist Ihr diastolischer Blutdruck normalerweise (unterer Wert)?",
+            "key": "pressure",
+            "a": [
+                { "t": "Unter 70", "s": 0 },
+                { "t": "70 - 74", "s": 1 },
+                { "t": "75 - 79", "s": 2 },
+                { "t": "80 - 84", "s": 3 },
+                { "t": "85 - 89", "s": 4 }
+            ]
+        },
+        {
+            "q": "Hatte oder hat ein Elternteil Bluthochdruck?",
+            "key": "family",
+            "a": [
+                { "t": "Ja", "s": 2 },
+                { "t": "Nein", "s": 0 }
+            ]
+        },
+        {
+            "q": "Rauchen Sie derzeit?",
+            "key": "smoke",
+            "a": [
+                { "t": "Ja", "s": 1 },
+                { "t": "Nein", "s": 0 }
+            ]
+        },
+        {
+            "q": "Geben Sie Größe und Gewicht für das BMI-Risiko ein",
+            "key": "weight",
+            "isBMI": true
+        }
+    ]
+}

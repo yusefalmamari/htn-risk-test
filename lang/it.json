@@ -1,0 +1,105 @@
+{
+    "meta": {
+        "title": "Test di valutazione del rischio di ipertensione",
+        "description": "Fai questa breve valutazione basata sul punteggio di Framingham per conoscere i tuoi fattori di rischio di pressione alta e proteggere la salute del cuore."
+    },
+    "language": {
+        "label": "Lingua",
+        "loadError": "Impossibile caricare il file della lingua."
+    },
+    "buttons": {
+        "continue": "Continua",
+        "back": "Indietro",
+        "retry": "Ricomincia il test"
+    },
+    "bmi": {
+        "units": "Unità di misura",
+        "metric": {
+            "label": "Metrico",
+            "height": "Altezza (cm)",
+            "weight": "Peso (kg)"
+        },
+        "imperial": {
+            "label": "Imperiale",
+            "feet": "Altezza (ft)",
+            "inches": "Altezza (in)",
+            "weight": "Peso (lb)"
+        },
+        "error": "Inserisci valori validi"
+    },
+    "result": {
+        "title": "Risultato della valutazione",
+        "message": "Nota: questa è una valutazione basata sul punteggio di rischio di ipertensione di Framingham. Punteggi alti indicano la necessità di controllare da vicino la pressione e modificare lo stile di vita."
+    },
+    "levels": ["Rischio basso", "Rischio moderato", "Rischio alto"],
+    "table": {
+        "caption": "Livelli di rischio in base al punteggio",
+        "risk": "Livello di rischio",
+        "score": "Punteggio"
+    },
+    "questions": [
+        {
+            "q": "Qual è il tuo sesso?",
+            "key": "sex",
+            "a": [
+                { "t": "Maschio", "s": 0, "id": "male" },
+                { "t": "Femmina", "s": 1, "id": "female" }
+            ]
+        },
+        {
+            "q": "Quanti anni hai?",
+            "key": "age",
+            "a": [
+                { "t": "Meno di 35", "s": 0 },
+                { "t": "35 - 44", "s": 2 },
+                { "t": "45 - 54", "s": 4 },
+                { "t": "55 - 64", "s": 6 },
+                { "t": "65 o più", "s": 8 }
+            ]
+        },
+        {
+            "q": "Qual è di solito la tua pressione sistolica (il valore massimo)?",
+            "key": "pressure",
+            "a": [
+                { "t": "Meno di 115", "s": 0 },
+                { "t": "115 - 119", "s": 2 },
+                { "t": "120 - 124", "s": 4 },
+                { "t": "125 - 129", "s": 6 },
+                { "t": "130 - 134", "s": 8 },
+                { "t": "135 - 139", "s": 10 }
+            ]
+        },
+        {
+            "q": "Qual è di solito la tua pressione diastolica (il valore minimo)?",
+            "key": "pressure",
+            "a": [
+                { "t": "Meno di 70", "s": 0 },
+                { "t": "70 - 74", "s": 1 },
+                { "t": "75 - 79", "s": 2 },
+                { "t": "80 - 84", "s": 3 },
+                { "t": "85 - 89", "s": 4 }
+            ]
+        },
+        {
+            "q": "Uno dei tuoi genitori ha sofferto di ipertensione?",
+            "key": "family",
+            "a": [
+                { "t": "Sì", "s": 2 },
+                { "t": "No", "s": 0 }
+            ]
+        },
+        {
+            "q": "Attualmente fumi?",
+            "key": "smoke",
+            "a": [
+                { "t": "Sì", "s": 1 },
+                { "t": "No", "s": 0 }
+            ]
+        },
+        {
+            "q": "Inserisci altezza e peso per valutare il rischio in base all’IMC",
+            "key": "weight",
+            "isBMI": true
+        }
+    ]
+}

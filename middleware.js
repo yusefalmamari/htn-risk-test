@@ -20,8 +20,8 @@ export const config = {
     matcher: ["/"],
 };
 
-const DEFAULT = "en";
-const FALLBACK_LANGUAGES = [{ code: "en", name: "English", dir: "ltr" }];
+const DEFAULT = "en-US";
+const FALLBACK_LANGUAGES = [{ code: "en-US", name: "English", dir: "ltr" }];
 const FALLBACK_TITLE = "Hypertension Risk Assessment Quiz";
 const FALLBACK_DESCRIPTION =
     "Take our quick hypertension risk assessment based on the Framingham Risk Score to evaluate your high blood pressure risk factors and protect your heart health.";
@@ -84,7 +84,7 @@ export default async function middleware(request) {
     const description = escapeHtml(strings.metaDescription || strings.appDescription || FALLBACK_DESCRIPTION);
 
     const html = (await htmlRes.text())
-        .replace('<html lang="en">', () => `<html lang="${locale}" dir="${dir}">`)
+        .replace('<html lang="en-US">', () => `<html lang="${locale}" dir="${dir}">`)
         .replace(/<title>.*?<\/title>/, () => `<title>${title}</title>`)
         .replace(
             /<meta\s+name="description"[^>]*>/,

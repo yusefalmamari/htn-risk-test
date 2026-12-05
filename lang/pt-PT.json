@@ -1,0 +1,173 @@
+{
+    "meta": {
+        "title": "Teste de Risco de Hipertensão",
+        "description": "Faça esta breve avaliação baseada na pontuação de Framingham para conhecer os seus fatores de risco de tensão arterial alta e proteger a saúde do seu coração."
+    },
+    "language": {
+        "label": "Idioma",
+        "loadError": "Não foi possível carregar o ficheiro de idioma."
+    },
+    "buttons": {
+        "continue": "Continuar",
+        "back": "Voltar",
+        "retry": "Reiniciar teste"
+    },
+    "bmi": {
+        "units": "Unidades",
+        "metric": {
+            "label": "Métrico",
+            "height": "Altura (cm)",
+            "weight": "Peso (kg)"
+        },
+        "imperial": {
+            "label": "Imperial",
+            "feet": "Altura (ft)",
+            "inches": "Altura (in)",
+            "weight": "Peso (lb)"
+        },
+        "error": "Introduza valores válidos"
+    },
+    "result": {
+        "title": "Resultado da avaliação",
+        "message": "Nota: esta avaliação baseia-se na pontuação de risco de hipertensão de Framingham. Pontuações elevadas indicam a necessidade de vigiar de perto a tensão arterial e ajustar o estilo de vida."
+    },
+    "levels": ["Risco baixo", "Risco moderado", "Risco elevado"],
+    "table": {
+        "caption": "Níveis de risco por pontuação",
+        "risk": "Nível de risco",
+        "score": "Pontuação"
+    },
+    "questions": [
+        {
+            "q": "Qual é o seu sexo?",
+            "key": "sex",
+            "a": [
+                {
+                    "t": "Masculino",
+                    "s": 0,
+                    "id": "male"
+                },
+                {
+                    "t": "Feminino",
+                    "s": 1,
+                    "id": "female"
+                }
+            ]
+        },
+        {
+            "q": "Que idade tem?",
+            "key": "age",
+            "a": [
+                {
+                    "t": "Menos de 35",
+                    "s": 0
+                },
+                {
+                    "t": "35 - 44",
+                    "s": 2
+                },
+                {
+                    "t": "45 - 54",
+                    "s": 4
+                },
+                {
+                    "t": "55 - 64",
+                    "s": 6
+                },
+                {
+                    "t": "65 ou mais",
+                    "s": 8
+                }
+            ]
+        },
+        {
+            "q": "Qual é a sua tensão arterial sistólica habitual (o valor máximo)?",
+            "key": "pressure",
+            "a": [
+                {
+                    "t": "Menos de 115",
+                    "s": 0
+                },
+                {
+                    "t": "115 - 119",
+                    "s": 2
+                },
+                {
+                    "t": "120 - 124",
+                    "s": 4
+                },
+                {
+                    "t": "125 - 129",
+                    "s": 6
+                },
+                {
+                    "t": "130 - 134",
+                    "s": 8
+                },
+                {
+                    "t": "135 - 139",
+                    "s": 10
+                }
+            ]
+        },
+        {
+            "q": "Qual é a sua tensão arterial diastólica habitual (o valor mínimo)?",
+            "key": "pressure",
+            "a": [
+                {
+                    "t": "Menos de 70",
+                    "s": 0
+                },
+                {
+                    "t": "70 - 74",
+                    "s": 1
+                },
+                {
+                    "t": "75 - 79",
+                    "s": 2
+                },
+                {
+                    "t": "80 - 84",
+                    "s": 3
+                },
+                {
+                    "t": "85 - 89",
+                    "s": 4
+                }
+            ]
+        },
+        {
+            "q": "Algum dos seus pais teve hipertensão?",
+            "key": "family",
+            "a": [
+                {
+                    "t": "Sim",
+                    "s": 2
+                },
+                {
+                    "t": "Não",
+                    "s": 0
+                }
+            ]
+        },
+        {
+            "q": "Fuma atualmente?",
+            "key": "smoke",
+            "a": [
+                {
+                    "t": "Sim",
+                    "s": 1
+                },
+                {
+                    "t": "Não",
+                    "s": 0
+                }
+            ]
+        },
+        {
+            "q": "Introduza a sua altura e o seu peso para calcular o risco associado ao IMC",
+            "key": "weight",
+            "isBMI": true
+        }
+    ]
+}

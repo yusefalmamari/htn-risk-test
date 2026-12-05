@@ -1,0 +1,105 @@
+{
+    "meta": {
+        "title": "Test d’évaluation du risque d’hypertension",
+        "description": "Répondez à cette évaluation rapide basée sur le score de Framingham pour connaître vos facteurs de risque d’hypertension et protéger votre santé cardiaque."
+    },
+    "language": {
+        "label": "Langue",
+        "loadError": "Impossible de charger le fichier de langue."
+    },
+    "buttons": {
+        "continue": "Continuer",
+        "back": "Retour",
+        "retry": "Recommencer le test"
+    },
+    "bmi": {
+        "units": "Unités",
+        "metric": {
+            "label": "Métrique",
+            "height": "Taille (cm)",
+            "weight": "Poids (kg)"
+        },
+        "imperial": {
+            "label": "Impérial",
+            "feet": "Taille (ft)",
+            "inches": "Taille (in)",
+            "weight": "Poids (lb)"
+        },
+        "error": "Veuillez saisir des valeurs valides"
+    },
+    "result": {
+        "title": "Résultat de l’évaluation",
+        "message": "Remarque : cette évaluation est basée sur le score de risque d’hypertension de Framingham. Un score élevé indique la nécessité de surveiller de près votre tension et d’adapter votre mode de vie."
+    },
+    "levels": ["Risque faible", "Risque modéré", "Risque élevé"],
+    "table": {
+        "caption": "Niveaux de risque selon le score",
+        "risk": "Niveau de risque",
+        "score": "Score"
+    },
+    "questions": [
+        {
+            "q": "Quel est votre sexe ?",
+            "key": "sex",
+            "a": [
+                { "t": "Homme", "s": 0, "id": "male" },
+                { "t": "Femme", "s": 1, "id": "female" }
+            ]
+        },
+        {
+            "q": "Quel âge avez-vous ?",
+            "key": "age",
+            "a": [
+                { "t": "Moins de 35 ans", "s": 0 },
+                { "t": "35 - 44 ans", "s": 2 },
+                { "t": "45 - 54 ans", "s": 4 },
+                { "t": "55 - 64 ans", "s": 6 },
+                { "t": "65 ans ou plus", "s": 8 }
+            ]
+        },
+        {
+            "q": "Quelle est votre pression artérielle systolique habituelle (chiffre du haut) ?",
+            "key": "pressure",
+            "a": [
+                { "t": "Moins de 115", "s": 0 },
+                { "t": "115 - 119", "s": 2 },
+                { "t": "120 - 124", "s": 4 },
+                { "t": "125 - 129", "s": 6 },
+                { "t": "130 - 134", "s": 8 },
+                { "t": "135 - 139", "s": 10 }
+            ]
+        },
+        {
+            "q": "Quelle est votre pression artérielle diastolique habituelle (chiffre du bas) ?",
+            "key": "pressure",
+            "a": [
+                { "t": "Moins de 70", "s": 0 },
+                { "t": "70 - 74", "s": 1 },
+                { "t": "75 - 79", "s": 2 },
+                { "t": "80 - 84", "s": 3 },
+                { "t": "85 - 89", "s": 4 }
+            ]
+        },
+        {
+            "q": "L’un de vos parents a-t-il souffert d’hypertension ?",
+            "key": "family",
+            "a": [
+                { "t": "Oui", "s": 2 },
+                { "t": "Non", "s": 0 }
+            ]
+        },
+        {
+            "q": "Fumez-vous actuellement ?",
+            "key": "smoke",
+            "a": [
+                { "t": "Oui", "s": 1 },
+                { "t": "Non", "s": 0 }
+            ]
+        },
+        {
+            "q": "Saisissez votre taille et votre poids pour évaluer le risque lié à l’IMC",
+            "key": "weight",
+            "isBMI": true
+        }
+    ]
+}

@@ -1,0 +1,105 @@
+{
+    "meta": {
+        "title": "Trắc nghiệm đánh giá nguy cơ tăng huyết áp",
+        "description": "Làm bài đánh giá ngắn dựa trên thang điểm nguy cơ Framingham để biết các yếu tố nguy cơ cao huyết áp và bảo vệ sức khỏe tim mạch."
+    },
+    "language": {
+        "label": "Ngôn ngữ",
+        "loadError": "Không thể tải tệp ngôn ngữ."
+    },
+    "buttons": {
+        "continue": "Tiếp tục",
+        "back": "Quay lại",
+        "retry": "Làm lại"
+    },
+    "bmi": {
+        "units": "Đơn vị",
+        "metric": {
+            "label": "Hệ mét",
+            "height": "Chiều cao (cm)",
+            "weight": "Cân nặng (kg)"
+        },
+        "imperial": {
+            "label": "Hệ Anh",
+            "feet": "Chiều cao (ft)",
+            "inches": "Chiều cao (in)",
+            "weight": "Cân nặng (lb)"
+        },
+        "error": "Vui lòng nhập giá trị hợp lệ"
+    },
+    "result": {
+        "title": "Kết quả đánh giá",
+        "message": "Lưu ý: Đây là đánh giá dựa trên thang điểm nguy cơ tăng huyết áp Framingham. Điểm cao cho thấy cần theo dõi sát huyết áp và điều chỉnh lối sống."
+    },
+    "levels": ["Nguy cơ thấp", "Nguy cơ trung bình", "Nguy cơ cao"],
+    "table": {
+        "caption": "Mức nguy cơ theo điểm",
+        "risk": "Mức nguy cơ",
+        "score": "Điểm"
+    },
+    "questions": [
+        {
+            "q": "Giới tính của bạn là gì?",
+            "key": "sex",
+            "a": [
+                { "t": "Nam", "s": 0, "id": "male" },
+                { "t": "Nữ", "s": 1, "id": "female" }
+            ]
+        },
+        {
+            "q": "Bạn bao nhiêu tuổi?",
+            "key": "age",
+            "a": [
+                { "t": "Dưới 35", "s": 0 },
+                { "t": "35 - 44", "s": 2 },
+                { "t": "45 - 54", "s": 4 },
+                { "t": "55 - 64", "s": 6 },
+                { "t": "Từ 65 trở lên", "s": 8 }
+            ]
+        },
+        {
+            "q": "Huyết áp tâm thu (số trên) thường ngày của bạn là bao nhiêu?",
+            "key": "pressure",
+            "a": [
+                { "t": "Dưới 115", "s": 0 },
+                { "t": "115 - 119", "s": 2 },
+                { "t": "120 - 124", "s": 4 },
+                { "t": "125 - 129", "s": 6 },
+                { "t": "130 - 134", "s": 8 },
+                { "t": "135 - 139", "s": 10 }
+            ]
+        },
+        {
+            "q": "Huyết áp tâm trương (số dưới) thường ngày của bạn là bao nhiêu?",
+            "key": "pressure",
+            "a": [
+                { "t": "Dưới 70", "s": 0 },
+                { "t": "70 - 74", "s": 1 },
+                { "t": "75 - 79", "s": 2 },
+                { "t": "80 - 84", "s": 3 },
+                { "t": "85 - 89", "s": 4 }
+            ]
+        },
+        {
+            "q": "Cha hoặc mẹ bạn có tiền sử tăng huyết áp không?",
+            "key": "family",
+            "a": [
+                { "t": "Có", "s": 2 },
+                { "t": "Không", "s": 0 }
+            ]
+        },
+        {
+            "q": "Hiện tại bạn có hút thuốc không?",
+            "key": "smoke",
+            "a": [
+                { "t": "Có", "s": 1 },
+                { "t": "Không", "s": 0 }
+            ]
+        },
+        {
+            "q": "Nhập chiều cao và cân nặng để đánh giá nguy cơ theo BMI",
+            "key": "weight",
+            "isBMI": true
+        }
+    ]
+}
